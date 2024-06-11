@@ -1,10 +1,10 @@
 %define keepstatic 1
 
-%global qt_version 5.15.10
+%global qt_version 5.15.14
 
 Summary: Qt5 - QtDeclarative component
 Name: opt-qt5-qtdeclarative
-Version: 5.15.10+kde29
+Version: 5.15.14+kde28
 Release: 1%{?dist}
 
 # See LICENSE.GPL LICENSE.LGPL LGPL_EXCEPTION.txt, for details
