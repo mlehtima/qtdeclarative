@@ -93,7 +93,7 @@ popd
 %{_opt_qt5_libdir}/libQt5QuickShapes.so.5*
 %{_opt_qt5_libdir}/libQt5QuickTest.so.5*
 %{_opt_qt5_plugindir}/qmltooling/
-%{_opt_qt5_archdatadir}/qml/
+%{_opt_qt5_qmldir}/
 
 %files tools
 %{_opt_qt5_bindir}/qml*
